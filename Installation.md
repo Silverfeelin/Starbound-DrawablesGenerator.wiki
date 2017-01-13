@@ -3,7 +3,7 @@ The Drawables Generator is an application built for Windows. It will **not** run
 ### Prerequisites
 
 If you haven't already installed .NET Framework 4.5, do so before setting up the application.  
-You can find the framework on the [official Microsoft page](https://www.microsoft.com/en-us/download/details.aspx?id=30653).
+* [.NET Framework 4.5](https://www.microsoft.com/en-us/download/details.aspx?id=30653).
 
 ### Installation
 
