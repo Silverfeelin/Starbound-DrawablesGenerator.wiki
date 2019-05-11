@@ -55,9 +55,21 @@ Creates a directives string which can be applied to a single texture (that suppo
 For proper results, you must define the `Source Image Size`. This value depends on the dimensions of the image you will be applying the output to.  
 For example, if you're creating directives to apply to a `32x64` image, the `Source Image Size` should be set to `32`; the smallest value.
 
+#### Options
+
+The single texture directives method has three generation options. You can access the options under the button.
+
+![](https://i.imgur.com/8p4i1w6.png?1)
+
+* **No options selected.** The drawable is generated using a sequence of signplaceholders. This is the most basic option but does produce the bulkiest directives string.
+* **Fade method.** This method shortens the directives string by applying a small fade between signplaceholders. The resulting colors may be off by a value of 1, which makes applying directives on top of the drawable unreliable.
+* **Scale method.** This method uses scaling to create a 256x256 placeholder. This method shortens the directives string and the resulting colors are the same as those on the image. This method does not work for images wider or higher than 256 pixels.
+
+Special thanks to [Nettle Boy](https://ilovebacons.com/members/nettle-boy.38/) for help with some of the generation methods.
+
 Example:  
 ```
-?replace;00000000=ffffff;ffffff00=ffffff?setcolor=ffffff?scalenearest=3?crop=0;0;32;16?blendmult=/objects/outpost/customsign/signplaceholder.png;0;0?replace;01000101=ff0000ff
+?setcolor=fff?replace;fff0=fff?scalenearest=3?crop=0;0;32;16?blendmult=/objects/outpost/customsign/signplaceholder.png;0;0?replace;01000101=ff0000ff
 ```
 
 ---
